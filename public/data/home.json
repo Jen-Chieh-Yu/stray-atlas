@@ -1,14 +1,14 @@
 {
- "snapshot_date": "2026-11-28",
- "generated_at_utc": "2026-11-28T03:54:52Z",
+ "snapshot_date": "2026-11-29",
+ "generated_at_utc": "2026-11-29T03:03:44Z",
  "roster": {
-  "count": 8752
+  "count": 8771
  },
  "median_days": 361,
  "kinds": {
   "狗": {
-   "count": 5991,
-   "mixed": 5572,
+   "count": 6008,
+   "mixed": 5588,
    "counties": {
     "新北市": 1298,
     "臺北市": 673,
@@ -28,13 +28,13 @@
     "花蓮縣": 133,
     "宜蘭縣": 209,
     "臺中市": 63,
-    "彰化縣": 357,
+    "彰化縣": 375,
     "苗栗縣": 123,
     "嘉義縣": 2,
-    "嘉義市": 25
+    "嘉義市": 24
    },
    "varieties": {
-    "混種犬": 5508,
+    "混種犬": 5524,
     "其他": 13,
     "": 4,
     "比特犬": 41,
@@ -52,7 +52,7 @@
     "美國惡霸犬": 5,
     "傑克羅素梗": 2,
     "比特犬之混種犬": 1,
-    "貴賓犬": 64,
+    "貴賓犬": 65,
     "大型雪納瑞": 1,
     "高加索犬": 1,
     "黃金獵犬": 2,
@@ -84,42 +84,42 @@
     "約克夏": 7,
     "波士頓梗": 1,
     "蝴蝶犬": 1,
-    "日本狐狸犬": 5,
     "卡斯羅": 1,
-    "萬能梗": 1,
+    "日本狐狸犬": 5,
     "西高地白梗": 1,
+    "萬能梗": 1,
     "巴哥犬": 1,
     "喜樂蒂牧羊犬": 1,
     "杜賓犬": 1,
     "北京犬": 1
    },
    "body": {
-    "MEDIUM": 3676,
-    "SMALL": 865,
-    "BIG": 1450
+    "MEDIUM": 3690,
+    "SMALL": 866,
+    "BIG": 1452
    },
    "age": {
-    "ADULT": 4851,
+    "ADULT": 4868,
     "CHILD": 917,
     "": 223
    },
    "bands": {
-    "0-30": 396,
-    "31-90": 538,
+    "0-30": 393,
+    "31-90": 559,
     "91-365": 1462,
-    "1-2y": 837,
+    "1-2y": 836,
     "2-5y": 1305,
     "5y+": 1453
    }
   },
   "貓": {
-   "count": 2744,
-   "mixed": 2706,
+   "count": 2746,
+   "mixed": 2707,
    "counties": {
-    "新北市": 1758,
+    "新北市": 1759,
     "桃園市": 92,
     "臺南市": 82,
-    "臺北市": 271,
+    "臺北市": 272,
     "臺中市": 14,
     "苗栗縣": 48,
     "連江縣": 5,
@@ -140,13 +140,13 @@
     "嘉義縣": 3
    },
    "varieties": {
-    "混種貓": 2706,
+    "混種貓": 2707,
     "英國長毛貓": 2,
     "喜馬拉雅貓(短毛)": 1,
     "賓士貓": 1,
     "美國短毛貓": 6,
     "波斯貓": 5,
-    "英國短毛貓": 11,
+    "英國短毛貓": 12,
     "暹羅貓": 2,
     "俄羅斯藍貓": 3,
     "美國長毛貓": 1,
@@ -158,19 +158,19 @@
     "短毛家貓": 1
    },
    "body": {
-    "SMALL": 1250,
+    "SMALL": 1251,
     "MEDIUM": 1326,
-    "BIG": 168
+    "BIG": 169
    },
    "age": {
     "": 23,
-    "ADULT": 1244,
+    "ADULT": 1246,
     "CHILD": 1477
    },
    "bands": {
-    "0-30": 292,
-    "31-90": 432,
-    "91-365": 1253,
+    "0-30": 283,
+    "31-90": 431,
+    "91-365": 1265,
     "1-2y": 484,
     "2-5y": 261,
     "5y+": 22
@@ -394,6 +394,23 @@
  "newest": {
   "狗": [
    {
+    "id": "476299",
+    "subid": "AAADG1151129001",
+    "kind": "狗",
+    "variety": "貴賓犬",
+    "group": "breed",
+    "sex": "M",
+    "body": "SMALL",
+    "colour": "白色",
+    "age": "ADULT",
+    "sterilized": "F",
+    "opendate": "",
+    "remark": "",
+    "photo": "",
+    "shelter": "dc67aab234",
+    "created": "2026-11-29"
+   },
+   {
     "id": "476260",
     "subid": "AAADG1151128001",
     "kind": "狗",
@@ -423,46 +440,46 @@
     "sterilized": "T",
     "opendate": "2026-11-27",
     "remark": "",
-    "photo": "",
+    "photo": "https://www.pet.gov.tw/upload/pic/1795921387676.png",
     "shelter": "c5e859af84",
     "created": "2026-11-27"
    },
    {
-    "id": "476244",
-    "subid": "AAAJG1151127002",
-    "kind": "狗",
-    "variety": "混種犬",
-    "group": "mixed",
-    "sex": "M",
-    "body": "MEDIUM",
-    "colour": "黃色",
-    "age": "ADULT",
-    "sterilized": "F",
-    "opendate": "2026-11-27",
-    "remark": "",
-    "photo": "",
-    "shelter": "9623d3b1d1",
-    "created": "2026-11-27"
-   },
-   {
-    "id": "476243",
-    "subid": "AAAJG1151127001",
+    "id": "476300",
+    "subid": "PAAAG1151127010",
     "kind": "狗",
     "variety": "混種犬",
     "group": "mixed",
     "sex": "F",
-    "body": "MEDIUM",
+    "body": "BIG",
     "colour": "黑色",
     "age": "ADULT",
     "sterilized": "F",
-    "opendate": "2026-11-27",
+    "opendate": "2026-12-09",
     "remark": "",
     "photo": "",
-    "shelter": "9623d3b1d1",
+    "shelter": "1b5bb4a344",
     "created": "2026-11-27"
    }
   ],
   "貓": [
+   {
+    "id": "476302",
+    "subid": "AAAFG1151129002",
+    "kind": "貓",
+    "variety": "混種貓",
+    "group": "mixed",
+    "sex": "F",
+    "body": "MEDIUM",
+    "colour": "三花色",
+    "age": "ADULT",
+    "sterilized": "T",
+    "opendate": "2026-11-29",
+    "remark": "",
+    "photo": "https://www.pet.gov.tw/upload/pic/1795921306118.png",
+    "shelter": "1266cec33d",
+    "created": "2026-11-29"
+   },
    {
     "id": "476265",
     "subid": "VAAAG115112805",
@@ -498,37 +515,20 @@
     "created": "2026-11-28"
    },
    {
-    "id": "476237",
-    "subid": "NAAAG1151127001",
+    "id": "476301",
+    "subid": "AAAFG1151129001",
     "kind": "貓",
     "variety": "混種貓",
     "group": "mixed",
-    "sex": "F",
-    "body": "SMALL",
-    "colour": "虎斑色",
-    "age": "CHILD",
-    "sterilized": "N",
-    "opendate": "2026-11-27",
+    "sex": "M",
+    "body": "BIG",
+    "colour": "黃白色",
+    "age": "ADULT",
+    "sterilized": "T",
+    "opendate": "2026-11-29",
     "remark": "",
-    "photo": "https://www.pet.gov.tw/upload/pic/1795765531009.png",
-    "shelter": "a25e924406",
-    "created": "2026-11-27"
-   },
-   {
-    "id": "476205",
-    "subid": "AAACG1151127006",
-    "kind": "貓",
-    "variety": "混種貓",
-    "group": "mixed",
-    "sex": "F",
-    "body": "MEDIUM",
-    "colour": "虎斑白色",
-    "age": "CHILD",
-    "sterilized": "F",
-    "opendate": "2026-11-27",
-    "remark": "",
-    "photo": "",
-    "shelter": "612844c74e",
+    "photo": "https://www.pet.gov.tw/upload/pic/1795921177794.png",
+    "shelter": "1266cec33d",
     "created": "2026-11-27"
    }
   ]

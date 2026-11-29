@@ -1,42 +1,42 @@
 {
-  "snapshot_date": "2026-11-28",
-  "generated_at_utc": "2026-11-28T03:54:51Z",
-  "rows": 8752,
+  "snapshot_date": "2026-11-29",
+  "generated_at_utc": "2026-11-29T03:03:43Z",
+  "rows": 8771,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5298,
+    "blank": 1062,
     "district": 1336,
-    "blank": 1054,
-    "landmark": 950,
+    "address": 5305,
+    "landmark": 954,
     "non_place": 114
   },
   "confidence": {
     "high": {
-      "rows": 9,
-      "share": 0.001
+      "rows": 8,
+      "share": 0.0009
     },
     "medium": {
-      "rows": 2093,
-      "share": 0.2391
+      "rows": 2092,
+      "share": 0.2385
     },
     "low": {
-      "rows": 5482,
-      "share": 0.6264
+      "rows": 5495,
+      "share": 0.6265
     },
     "none": {
-      "rows": 1168,
-      "share": 0.1335
+      "rows": 1176,
+      "share": 0.1341
     }
   },
   "county_source": {
-    "text": 183,
-    "shelter": 7401,
-    "none": 1168
+    "text": 182,
+    "shelter": 7413,
+    "none": 1176
   },
   "county_from_text_differs_from_shelter": 13,
   "district": {
-    "extracted": 3434,
-    "verified_against_reference": 3431,
+    "extracted": 3433,
+    "verified_against_reference": 3430,
     "not_in_that_county": 3
   },
   "samples": {
@@ -55,11 +55,11 @@
       "新店區民安路"
     ],
     "low": [
-      "月眉里月桃路６１５巷",
-      "樟新街(原拾獲地:木新市場)",
-      "嘉興街",
-      "延平北路一段",
-      "延平北路七段"
+      "三峽區三峽大橋上",
+      "昌吉街",
+      "民生東路三段",
+      "頂崁巷27號",
+      "田中高鐵特區"
     ],
     "none": [
       "不擬續養",
