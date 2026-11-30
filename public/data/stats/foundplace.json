@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-11-29",
-  "generated_at_utc": "2026-11-29T03:03:43Z",
-  "rows": 8771,
+  "snapshot_date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T03:27:39Z",
+  "rows": 8763,
   "district_reference": "loaded",
   "place_kinds": {
-    "blank": 1062,
-    "district": 1336,
-    "address": 5305,
-    "landmark": 954,
+    "address": 5303,
+    "blank": 1068,
+    "district": 1326,
+    "landmark": 952,
     "non_place": 114
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2092,
-      "share": 0.2385
+      "rows": 2095,
+      "share": 0.2391
     },
     "low": {
-      "rows": 5495,
-      "share": 0.6265
+      "rows": 5478,
+      "share": 0.6251
     },
     "none": {
-      "rows": 1176,
-      "share": 0.1341
+      "rows": 1182,
+      "share": 0.1349
     }
   },
   "county_source": {
-    "text": 182,
-    "shelter": 7413,
-    "none": 1176
+    "text": 181,
+    "shelter": 7400,
+    "none": 1182
   },
-  "county_from_text_differs_from_shelter": 13,
+  "county_from_text_differs_from_shelter": 12,
   "district": {
-    "extracted": 3433,
-    "verified_against_reference": 3430,
+    "extracted": 3426,
+    "verified_against_reference": 3423,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "斗六市重光東路",
-      "斗六市永安路",
-      "斗六市北平路",
-      "萬里區玉田路",
-      "新店區民安路"
+      "樹林區大安路95號",
+      "鶯歌區國中街7號",
+      "林口區後湖路56-28號",
+      "八里區中華路",
+      "新莊區公園一路"
     ],
     "low": [
-      "三峽區三峽大橋上",
-      "昌吉街",
-      "民生東路三段",
-      "頂崁巷27號",
-      "田中高鐵特區"
+      "槺榔里民有三路６６６巷",
+      "高雙里東豐路",
+      "昌榮巷",
+      "延平北路七段",
+      "富美路"
     ],
     "none": [
       "不擬續養",
