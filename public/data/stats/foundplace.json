@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T03:39:29Z",
-  "rows": 8763,
+  "snapshot_date": "2026-12-06",
+  "generated_at_utc": "2026-12-06T03:15:43Z",
+  "rows": 8769,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5302,
-    "landmark": 951,
-    "blank": 1060,
-    "district": 1336,
+    "address": 5299,
+    "blank": 1071,
+    "district": 1335,
+    "landmark": 950,
     "non_place": 114
   },
   "confidence": {
@@ -16,50 +16,50 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2125,
-      "share": 0.2425
+      "rows": 2133,
+      "share": 0.2432
     },
     "low": {
-      "rows": 5456,
-      "share": 0.6226
+      "rows": 5443,
+      "share": 0.6207
     },
     "none": {
-      "rows": 1174,
-      "share": 0.134
+      "rows": 1185,
+      "share": 0.1351
     }
   },
   "county_source": {
     "text": 180,
-    "shelter": 7409,
-    "none": 1174
+    "shelter": 7404,
+    "none": 1185
   },
   "county_from_text_differs_from_shelter": 13,
   "district": {
-    "extracted": 3466,
-    "verified_against_reference": 3463,
+    "extracted": 3473,
+    "verified_against_reference": 3470,
     "not_in_that_county": 3
   },
   "samples": {
     "high": [
+      "新北市三峽區中山路365-13號",
       "三重區新北市三重區溪尾街293號旁",
       "林口區新北市林口區湖南里０３１鄰文林六街６２巷１７號",
-      "新北市三峽區中山路365-13號",
       "基隆市安樂區崇德路18號1樓",
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "台南市永康區勝利街",
+      "板橋區中山路二段137號",
       "三重區三重區環河北路三段502號親水公園",
-      "林口區林口大水湳路上",
-      "北投區尊賢街",
-      "林口區林口區文化三路二段41巷55號"
+      "林口區林口區中華一路",
+      "林口區林口區中山路",
+      "五股區御史路"
     ],
     "low": [
-      "備內街",
-      "添福里45號",
-      "康寧路1段156巷",
-      "溪山里\t至善路三段２９０巷",
-      "公正巷"
+      "鳥松路",
+      "忠孝三路",
+      "裕成里裕成路１６４巷",
+      "仁愛路三段(原拾獲地:忠孝新生站)",
+      "延平北路五段５９巷８弄"
     ],
     "none": [
       "民眾不擬續養",
