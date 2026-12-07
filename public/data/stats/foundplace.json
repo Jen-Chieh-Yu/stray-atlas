@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T03:15:43Z",
-  "rows": 8769,
+  "snapshot_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T03:31:13Z",
+  "rows": 8753,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5299,
-    "blank": 1071,
-    "district": 1335,
-    "landmark": 950,
+    "blank": 1075,
+    "address": 5282,
+    "district": 1334,
+    "landmark": 948,
     "non_place": 114
   },
   "confidence": {
@@ -17,26 +17,26 @@
     },
     "medium": {
       "rows": 2133,
-      "share": 0.2432
+      "share": 0.2437
     },
     "low": {
-      "rows": 5443,
-      "share": 0.6207
+      "rows": 5423,
+      "share": 0.6196
     },
     "none": {
-      "rows": 1185,
-      "share": 0.1351
+      "rows": 1189,
+      "share": 0.1358
     }
   },
   "county_source": {
     "text": 180,
-    "shelter": 7404,
-    "none": 1185
+    "shelter": 7384,
+    "none": 1189
   },
   "county_from_text_differs_from_shelter": 13,
   "district": {
-    "extracted": 3473,
-    "verified_against_reference": 3470,
+    "extracted": 3472,
+    "verified_against_reference": 3469,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
+      "蘆洲區民族路422巷",
       "板橋區中山路二段137號",
       "三重區三重區環河北路三段502號親水公園",
       "林口區林口區中華一路",
-      "林口區林口區中山路",
-      "五股區御史路"
+      "林口區林口區中山路"
     ],
     "low": [
-      "鳥松路",
-      "忠孝三路",
-      "裕成里裕成路１６４巷",
-      "仁愛路三段(原拾獲地:忠孝新生站)",
-      "延平北路五段５９巷８弄"
+      "中華路五段",
+      "公道五路三段",
+      "68快速道路0.2km",
+      "明湖路",
+      "平菁街"
     ],
     "none": [
       "民眾不擬續養",

@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T03:15:43Z",
-  "source_file": "data/raw/2026-12-06.csv.gz",
-  "rows": 8769,
+  "snapshot_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T03:31:13Z",
+  "source_file": "data/raw/2026-12-07.csv.gz",
+  "rows": 8753,
   "columns_in_source": 28,
   "columns_after_clean": 20,
   "fields": {
@@ -83,7 +83,7 @@
   ],
   "cleaning_actions": {
     "opendate_sentinel_nulled": 96,
-    "opendate_in_the_future": 49,
+    "opendate_in_the_future": 48,
     "rows_without_createtime": 0
   },
   "coverage": {
@@ -95,22 +95,22 @@
     "animal_Variety": 0.9995,
     "animal_sex": 1.0,
     "animal_bodytype": 1.0,
-    "animal_colour": 0.968,
-    "animal_age": 0.9721,
+    "animal_colour": 0.9679,
+    "animal_age": 0.972,
     "animal_sterilization": 1.0,
-    "animal_foundplace": 0.8779,
-    "animal_remark": 0.3028,
-    "animal_opendate": 0.958,
-    "animal_update": 0.768,
+    "animal_foundplace": 0.8772,
+    "animal_remark": 0.3032,
+    "animal_opendate": 0.9578,
+    "animal_update": 0.7674,
     "animal_createtime": 1.0,
     "shelter_name": 1.0,
-    "album_file": 0.7844,
+    "album_file": 0.7838,
     "shelter_address": 1.0,
     "shelter_tel": 1.0
   },
   "variety_groups": {
-    "mixed": 8311,
-    "breed": 441,
+    "mixed": 8292,
+    "breed": 444,
     "unknown": 17
   },
   "areas": 22,
@@ -169,18 +169,18 @@
     }
   ],
   "days_in_shelter": {
-    "median": 365,
-    "p75": 1235,
-    "p90": 2666,
-    "max": 4770
+    "median": 367,
+    "p75": 1237,
+    "p90": 2672,
+    "max": 4771
   },
   "foundplace": {
-    "rows": 8769,
-    "nonblank_rows": 7698,
-    "unique_values": 4904,
+    "rows": 8753,
+    "nonblank_rows": 7678,
+    "unique_values": 4894,
     "rows_with_county_name": 184,
     "share_of_all_rows_with_county_name": 0.021,
     "rows_with_county_or_city_character": 349,
-    "share_of_nonblank_rows_with_county_or_city_character": 0.0453
+    "share_of_nonblank_rows_with_county_or_city_character": 0.0455
   }
 }
