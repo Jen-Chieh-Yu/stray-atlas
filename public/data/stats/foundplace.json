@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-07",
-  "generated_at_utc": "2026-12-07T03:31:13Z",
-  "rows": 8753,
+  "snapshot_date": "2026-12-18",
+  "generated_at_utc": "2026-12-18T01:29:42Z",
+  "rows": 8829,
   "district_reference": "loaded",
   "place_kinds": {
-    "blank": 1075,
-    "address": 5282,
-    "district": 1334,
-    "landmark": 948,
+    "address": 5330,
+    "district": 1336,
+    "blank": 1120,
+    "landmark": 929,
     "non_place": 114
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2133,
-      "share": 0.2437
+      "rows": 2153,
+      "share": 0.2439
     },
     "low": {
-      "rows": 5423,
-      "share": 0.6196
+      "rows": 5434,
+      "share": 0.6155
     },
     "none": {
-      "rows": 1189,
-      "share": 0.1358
+      "rows": 1234,
+      "share": 0.1398
     }
   },
   "county_source": {
-    "text": 180,
-    "shelter": 7384,
-    "none": 1189
+    "text": 178,
+    "shelter": 7417,
+    "none": 1234
   },
-  "county_from_text_differs_from_shelter": 13,
+  "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3472,
-    "verified_against_reference": 3469,
+    "extracted": 3494,
+    "verified_against_reference": 3491,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "蘆洲區民族路422巷",
-      "板橋區中山路二段137號",
-      "三重區三重區環河北路三段502號親水公園",
-      "林口區林口區中華一路",
-      "林口區林口區中山路"
+      "崙背鄉東興路",
+      "斗六市虎溪路",
+      "蘆洲區蘆洲區和平路97巷",
+      "金寧鄉湖埔村慈湖路一段",
+      "金寧鄉榜林村伯玉路一段"
     ],
     "low": [
-      "中華路五段",
-      "公道五路三段",
-      "68快速道路0.2km",
-      "明湖路",
-      "平菁街"
+      "瑞南街",
+      "林內鄉林中村",
+      "林內鄉重興村",
+      "西螺鎮廣興里",
+      "斗六市梅林里"
     ],
     "none": [
       "民眾不擬續養",
