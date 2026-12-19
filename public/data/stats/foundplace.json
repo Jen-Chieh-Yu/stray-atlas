@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T01:29:42Z",
-  "rows": 8829,
+  "snapshot_date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T01:18:26Z",
+  "rows": 8832,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5330,
-    "district": 1336,
-    "blank": 1120,
-    "landmark": 929,
+    "address": 5334,
+    "blank": 1123,
+    "district": 1334,
+    "landmark": 927,
     "non_place": 114
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2153,
+      "rows": 2154,
       "share": 0.2439
     },
     "low": {
-      "rows": 5434,
-      "share": 0.6155
+      "rows": 5433,
+      "share": 0.6151
     },
     "none": {
-      "rows": 1234,
-      "share": 0.1398
+      "rows": 1237,
+      "share": 0.1401
     }
   },
   "county_source": {
     "text": 178,
     "shelter": 7417,
-    "none": 1234
+    "none": 1237
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3494,
-    "verified_against_reference": 3491,
+    "extracted": 3493,
+    "verified_against_reference": 3490,
     "not_in_that_county": 3
   },
   "samples": {
@@ -50,16 +50,16 @@
     "medium": [
       "崙背鄉東興路",
       "斗六市虎溪路",
-      "蘆洲區蘆洲區和平路97巷",
-      "金寧鄉湖埔村慈湖路一段",
-      "金寧鄉榜林村伯玉路一段"
+      "新店區新店後街2巷",
+      "金城鎮北門里中興路",
+      "蘆洲區蘆洲區和平路97巷"
     ],
     "low": [
-      "瑞南街",
+      "中西路",
       "林內鄉林中村",
       "林內鄉重興村",
       "西螺鎮廣興里",
-      "斗六市梅林里"
+      "口湖鄉宜梧滯洪池"
     ],
     "none": [
       "民眾不擬續養",
