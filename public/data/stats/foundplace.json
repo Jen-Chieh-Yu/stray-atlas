@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T01:18:26Z",
-  "rows": 8832,
+  "snapshot_date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T01:57:31Z",
+  "rows": 8817,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5334,
-    "blank": 1123,
+    "address": 5326,
+    "blank": 1119,
+    "landmark": 924,
     "district": 1334,
-    "landmark": 927,
     "non_place": 114
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2154,
-      "share": 0.2439
+      "rows": 2155,
+      "share": 0.2444
     },
     "low": {
-      "rows": 5433,
-      "share": 0.6151
+      "rows": 5421,
+      "share": 0.6148
     },
     "none": {
-      "rows": 1237,
-      "share": 0.1401
+      "rows": 1233,
+      "share": 0.1398
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7417,
-    "none": 1237
+    "shelter": 7406,
+    "none": 1233
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3493,
-    "verified_against_reference": 3490,
+    "extracted": 3494,
+    "verified_against_reference": 3491,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
+      "板橋區永翠路348號",
       "崙背鄉東興路",
       "斗六市虎溪路",
       "新店區新店後街2巷",
-      "金城鎮北門里中興路",
-      "蘆洲區蘆洲區和平路97巷"
+      "金城鎮北門里中興路"
     ],
     "low": [
-      "中西路",
-      "林內鄉林中村",
-      "林內鄉重興村",
-      "西螺鎮廣興里",
-      "口湖鄉宜梧滯洪池"
+      "成功路四段(原北投 光明路)",
+      "福德街221巷",
+      "仁三路61巷",
+      "水源路13之3號",
+      "正信路"
     ],
     "none": [
       "民眾不擬續養",
