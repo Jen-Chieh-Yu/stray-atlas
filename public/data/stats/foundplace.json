@@ -1,14 +1,14 @@
 {
-  "snapshot_date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T01:57:31Z",
-  "rows": 8817,
+  "snapshot_date": "2026-12-21",
+  "generated_at_utc": "2026-12-21T01:16:59Z",
+  "rows": 8818,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5326,
-    "blank": 1119,
-    "landmark": 924,
-    "district": 1334,
-    "non_place": 114
+    "address": 5329,
+    "blank": 1121,
+    "landmark": 922,
+    "non_place": 114,
+    "district": 1332
   },
   "confidence": {
     "high": {
@@ -20,23 +20,23 @@
       "share": 0.2444
     },
     "low": {
-      "rows": 5421,
-      "share": 0.6148
+      "rows": 5420,
+      "share": 0.6147
     },
     "none": {
-      "rows": 1233,
-      "share": 0.1398
+      "rows": 1235,
+      "share": 0.1401
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7406,
-    "none": 1233
+    "shelter": 7405,
+    "none": 1235
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3494,
-    "verified_against_reference": 3491,
+    "extracted": 3492,
+    "verified_against_reference": 3489,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "板橋區永翠路348號",
+      "五股區五股民義路一段17_13號",
+      "三重區成功路中興橋下",
       "崙背鄉東興路",
       "斗六市虎溪路",
-      "新店區新店後街2巷",
-      "金城鎮北門里中興路"
+      "新店區新店後街2巷"
     ],
     "low": [
-      "成功路四段(原北投 光明路)",
-      "福德街221巷",
-      "仁三路61巷",
-      "水源路13之3號",
-      "正信路"
+      "大同北路12號",
+      "埔頭路271巷",
+      "文鄉路39巷3號",
+      "彰南路五段142巷12之5號",
+      "體育場"
     ],
     "none": [
       "民眾不擬續養",
