@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-21",
-  "generated_at_utc": "2026-12-21T01:16:58Z",
-  "source_file": "data/raw/2026-12-21.csv.gz",
-  "rows": 8818,
+  "snapshot_date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T02:09:46Z",
+  "source_file": "data/raw/2026-12-28.csv.gz",
+  "rows": 8794,
   "columns_in_source": 28,
   "columns_after_clean": 20,
   "fields": {
@@ -82,8 +82,8 @@
     }
   ],
   "cleaning_actions": {
-    "opendate_sentinel_nulled": 96,
-    "opendate_in_the_future": 62,
+    "opendate_sentinel_nulled": 98,
+    "opendate_in_the_future": 30,
     "rows_without_createtime": 0
   },
   "coverage": {
@@ -95,23 +95,23 @@
     "animal_Variety": 0.9995,
     "animal_sex": 1.0,
     "animal_bodytype": 1.0,
-    "animal_colour": 0.9703,
+    "animal_colour": 0.97,
     "animal_age": 0.9723,
     "animal_sterilization": 1.0,
-    "animal_foundplace": 0.8729,
-    "animal_remark": 0.3044,
-    "animal_opendate": 0.9594,
-    "animal_update": 0.7628,
+    "animal_foundplace": 0.8737,
+    "animal_remark": 0.3048,
+    "animal_opendate": 0.9591,
+    "animal_update": 0.7601,
     "animal_createtime": 1.0,
     "shelter_name": 1.0,
-    "album_file": 0.7817,
+    "album_file": 0.7787,
     "shelter_address": 1.0,
     "shelter_tel": 1.0
   },
   "variety_groups": {
-    "mixed": 8364,
+    "mixed": 8341,
     "breed": 437,
-    "unknown": 17
+    "unknown": 16
   },
   "areas": 22,
   "shelters": 37,
@@ -169,18 +169,18 @@
     }
   ],
   "days_in_shelter": {
-    "median": 375,
-    "p75": 1245,
-    "p90": 2652,
-    "max": 4785
+    "median": 379,
+    "p75": 1252,
+    "p90": 2656,
+    "max": 4792
   },
   "foundplace": {
-    "rows": 8818,
-    "nonblank_rows": 7697,
-    "unique_values": 4916,
-    "rows_with_county_name": 182,
+    "rows": 8794,
+    "nonblank_rows": 7683,
+    "unique_values": 4915,
+    "rows_with_county_name": 181,
     "share_of_all_rows_with_county_name": 0.0206,
-    "rows_with_county_or_city_character": 338,
+    "rows_with_county_or_city_character": 337,
     "share_of_nonblank_rows_with_county_or_city_character": 0.0439
   }
 }
