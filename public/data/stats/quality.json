@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-28",
- "generated_at_utc": "2026-12-28T02:09:51Z",
- "rows": 8794,
+ "snapshot_date": "2026-12-29",
+ "generated_at_utc": "2026-12-29T04:13:40Z",
+ "rows": 8826,
  "min_rows_for_grade": 100,
  "metrics": [
   {
@@ -12,7 +12,7 @@
     "good": 0.9,
     "fair": 0.75
    },
-   "national": 0.7787
+   "national": 0.7793
   },
   {
    "key": "place",
@@ -22,7 +22,7 @@
     "good": 0.6,
     "fair": 0.3
    },
-   "national": 0.3989
+   "national": 0.4001
   },
   {
    "key": "sterilization",
@@ -32,7 +32,7 @@
     "good": 0.9,
     "fair": 0.7
    },
-   "national": 0.8763
+   "national": 0.8757
   },
   {
    "key": "opendate",
@@ -42,7 +42,7 @@
     "good": 0.95,
     "fair": 0.85
    },
-   "national": 0.9557
+   "national": 0.9531
   }
  ],
  "counties": [
@@ -50,12 +50,12 @@
    "pkid": "3",
    "name": "新北市",
    "shelters": 9,
-   "rows": 3165,
+   "rows": 3171,
    "scores": {
-    "photo": 0.4379,
-    "place": 0.7782,
-    "sterilization": 0.981,
-    "opendate": 0.9441
+    "photo": 0.4374,
+    "place": 0.7789,
+    "sterilization": 0.9808,
+    "opendate": 0.9436
    },
    "grades": {
     "photo": "poor",
@@ -68,11 +68,11 @@
    "pkid": "2",
    "name": "臺北市",
    "shelters": 1,
-   "rows": 947,
+   "rows": 949,
    "scores": {
     "photo": 0.9968,
     "place": 0.0116,
-    "sterilization": 0.9662,
+    "sterilization": 0.9652,
     "opendate": 0.9968
    },
    "grades": {
@@ -86,12 +86,12 @@
    "pkid": "16",
    "name": "臺南市",
    "shelters": 2,
-   "rows": 624,
+   "rows": 628,
    "scores": {
-    "photo": 0.875,
-    "place": 0.101,
-    "sterilization": 0.391,
-    "opendate": 0.9696
+    "photo": 0.8758,
+    "place": 0.1003,
+    "sterilization": 0.3885,
+    "opendate": 0.9618
    },
    "grades": {
     "photo": "fair",
@@ -104,12 +104,12 @@
    "pkid": "17",
    "name": "高雄市",
    "shelters": 2,
-   "rows": 506,
+   "rows": 508,
    "scores": {
     "photo": 0.9941,
-    "place": 0.0494,
-    "sterilization": 0.7806,
-    "opendate": 0.9091
+    "place": 0.0492,
+    "sterilization": 0.7776,
+    "opendate": 0.9134
    },
    "grades": {
     "photo": "good",
@@ -126,8 +126,8 @@
    "scores": {
     "photo": 0.9876,
     "place": 0.0455,
-    "sterilization": 0.8675,
-    "opendate": 0.913
+    "sterilization": 0.8758,
+    "opendate": 0.9089
    },
    "grades": {
     "photo": "good",
@@ -140,12 +140,12 @@
    "pkid": "11",
    "name": "彰化縣",
    "shelters": 2,
-   "rows": 415,
+   "rows": 421,
    "scores": {
-    "photo": 0.9855,
-    "place": 0.0145,
-    "sterilization": 0.7373,
-    "opendate": 0.9831
+    "photo": 0.9857,
+    "place": 0.0143,
+    "sterilization": 0.7292,
+    "opendate": 0.9857
    },
    "grades": {
     "photo": "good",
@@ -158,18 +158,18 @@
    "pkid": "13",
    "name": "雲林縣",
    "shelters": 1,
-   "rows": 384,
+   "rows": 398,
    "scores": {
-    "photo": 0.9818,
-    "place": 0.9531,
-    "sterilization": 0.9896,
-    "opendate": 0.9766
+    "photo": 0.9824,
+    "place": 0.9523,
+    "sterilization": 0.9874,
+    "opendate": 0.9447
    },
    "grades": {
     "photo": "good",
     "place": "good",
     "sterilization": "good",
-    "opendate": "good"
+    "opendate": "fair"
    }
   },
   {
@@ -194,12 +194,12 @@
    "pkid": "12",
    "name": "南投縣",
    "shelters": 1,
-   "rows": 320,
+   "rows": 322,
    "scores": {
     "photo": 0.9969,
-    "place": 0.4594,
+    "place": 0.4565,
     "sterilization": 0.9969,
-    "opendate": 0.9688
+    "opendate": 0.9658
    },
    "grades": {
     "photo": "good",
@@ -212,12 +212,12 @@
    "pkid": "21",
    "name": "澎湖縣",
    "shelters": 1,
-   "rows": 306,
+   "rows": 303,
    "scores": {
-    "photo": 0.9706,
-    "place": 0.0163,
-    "sterilization": 0.9902,
-    "opendate": 0.9869
+    "photo": 0.9802,
+    "place": 0.0165,
+    "sterilization": 0.9901,
+    "opendate": 0.9868
    },
    "grades": {
     "photo": "good",
@@ -230,12 +230,12 @@
    "pkid": "5",
    "name": "宜蘭縣",
    "shelters": 1,
-   "rows": 250,
+   "rows": 252,
    "scores": {
-    "photo": 0.972,
-    "place": 0.016,
-    "sterilization": 0.272,
-    "opendate": 0.992
+    "photo": 0.9722,
+    "place": 0.0159,
+    "sterilization": 0.2698,
+    "opendate": 0.9921
    },
    "grades": {
     "photo": "good",
@@ -248,12 +248,12 @@
    "pkid": "9",
    "name": "苗栗縣",
    "shelters": 2,
-   "rows": 173,
+   "rows": 175,
    "scores": {
     "photo": 1.0,
-    "place": 0.8266,
-    "sterilization": 0.9595,
-    "opendate": 0.9769
+    "place": 0.8286,
+    "sterilization": 0.96,
+    "opendate": 0.9657
    },
    "grades": {
     "photo": "good",
@@ -270,7 +270,7 @@
    "scores": {
     "photo": 0.9935,
     "place": 0.0516,
-    "sterilization": 0.7935,
+    "sterilization": 0.8,
     "opendate": 0.9806
    },
    "grades": {
@@ -284,12 +284,12 @@
    "pkid": "8",
    "name": "新竹市",
    "shelters": 1,
-   "rows": 143,
+   "rows": 142,
    "scores": {
     "photo": 1.0,
     "place": 0.0,
-    "sterilization": 0.965,
-    "opendate": 0.8601
+    "sterilization": 0.9507,
+    "opendate": 0.8592
    },
    "grades": {
     "photo": "good",
@@ -305,9 +305,9 @@
    "rows": 139,
    "scores": {
     "photo": 1.0,
-    "place": 0.0288,
+    "place": 0.036,
     "sterilization": 0.9928,
-    "opendate": 0.8921
+    "opendate": 0.8777
    },
    "grades": {
     "photo": "good",
@@ -320,12 +320,12 @@
    "pkid": "7",
    "name": "新竹縣",
    "shelters": 2,
-   "rows": 119,
+   "rows": 121,
    "scores": {
-    "photo": 0.958,
-    "place": 0.0756,
+    "photo": 0.9587,
+    "place": 0.0744,
     "sterilization": 1.0,
-    "opendate": 0.9916
+    "opendate": 0.9917
    },
    "grades": {
     "photo": "good",
@@ -338,30 +338,12 @@
    "pkid": "20",
    "name": "臺東縣",
    "shelters": 1,
-   "rows": 81,
+   "rows": 77,
    "scores": {
-    "photo": 0.9877,
-    "place": 0.0741,
-    "sterilization": 0.284,
-    "opendate": 0.9877
-   },
-   "grades": {
-    "photo": "na",
-    "place": "na",
-    "sterilization": "na",
-    "opendate": "na"
-   }
-  },
-  {
-   "pkid": "10",
-   "name": "臺中市",
-   "shelters": 2,
-   "rows": 71,
-   "scores": {
-    "photo": 0.9718,
-    "place": 0.0282,
-    "sterilization": 0.9155,
-    "opendate": 1.0
+    "photo": 0.987,
+    "place": 0.0779,
+    "sterilization": 0.2987,
+    "opendate": 0.987
    },
    "grades": {
     "photo": "na",
@@ -380,6 +362,24 @@
     "place": 0.2676,
     "sterilization": 0.9577,
     "opendate": 0.9718
+   },
+   "grades": {
+    "photo": "na",
+    "place": "na",
+    "sterilization": "na",
+    "opendate": "na"
+   }
+  },
+  {
+   "pkid": "10",
+   "name": "臺中市",
+   "shelters": 2,
+   "rows": 69,
+   "scores": {
+    "photo": 0.971,
+    "place": 0.029,
+    "sterilization": 0.913,
+    "opendate": 1.0
    },
    "grades": {
     "photo": "na",
@@ -448,11 +448,11 @@
    "id": "e32bd54eef",
    "name": "臺北市動物之家",
    "county": "臺北市",
-   "rows": 947,
+   "rows": 949,
    "scores": {
     "photo": 0.9968,
     "place": 0.0116,
-    "sterilization": 0.9662,
+    "sterilization": 0.9652,
     "opendate": 0.9968
    },
    "grades": {
@@ -471,7 +471,7 @@
     "photo": 0.3005,
     "place": 0.8583,
     "sterilization": 0.9841,
-    "opendate": 0.8844
+    "opendate": 0.8855
    },
    "grades": {
     "photo": "poor",
@@ -484,12 +484,12 @@
    "id": "612844c74e",
    "name": "新北市新店區公立動物之家",
    "county": "新北市",
-   "rows": 705,
+   "rows": 708,
    "scores": {
-    "photo": 0.3262,
-    "place": 0.8113,
-    "sterilization": 0.9872,
-    "opendate": 0.9489
+    "photo": 0.3277,
+    "place": 0.8121,
+    "sterilization": 0.9859,
+    "opendate": 0.9449
    },
    "grades": {
     "photo": "poor",
@@ -502,10 +502,10 @@
    "id": "ff18cf76ba",
    "name": "新北市八里區公立動物之家",
    "county": "新北市",
-   "rows": 698,
+   "rows": 701,
    "scores": {
-    "photo": 0.4241,
-    "place": 0.8897,
+    "photo": 0.4208,
+    "place": 0.8916,
     "sterilization": 0.9971,
     "opendate": 0.9857
    },
@@ -524,8 +524,8 @@
    "scores": {
     "photo": 0.9876,
     "place": 0.0455,
-    "sterilization": 0.8675,
-    "opendate": 0.913
+    "sterilization": 0.8758,
+    "opendate": 0.9089
    },
    "grades": {
     "photo": "good",
@@ -538,36 +538,36 @@
    "id": "f02e1227af",
    "name": "臺南市動物之家善化站",
    "county": "臺南市",
-   "rows": 456,
+   "rows": 462,
    "scores": {
-    "photo": 0.8289,
-    "place": 0.1338,
-    "sterilization": 0.3531,
-    "opendate": 0.9583
+    "photo": 0.8312,
+    "place": 0.132,
+    "sterilization": 0.3506,
+    "opendate": 0.9481
    },
    "grades": {
     "photo": "fair",
     "place": "poor",
     "sterilization": "poor",
-    "opendate": "good"
+    "opendate": "fair"
    }
   },
   {
    "id": "142b8109f8",
    "name": "雲林縣流浪動物收容所",
    "county": "雲林縣",
-   "rows": 384,
+   "rows": 398,
    "scores": {
-    "photo": 0.9818,
-    "place": 0.9531,
-    "sterilization": 0.9896,
-    "opendate": 0.9766
+    "photo": 0.9824,
+    "place": 0.9523,
+    "sterilization": 0.9874,
+    "opendate": 0.9447
    },
    "grades": {
     "photo": "good",
     "place": "good",
     "sterilization": "good",
-    "opendate": "good"
+    "opendate": "fair"
    }
   },
   {
@@ -592,12 +592,12 @@
    "id": "3578faa084",
    "name": "南投縣公立動物收容所",
    "county": "南投縣",
-   "rows": 320,
+   "rows": 322,
    "scores": {
     "photo": 0.9969,
-    "place": 0.4594,
+    "place": 0.4565,
     "sterilization": 0.9969,
-    "opendate": 0.9688
+    "opendate": 0.9658
    },
    "grades": {
     "photo": "good",
@@ -628,12 +628,12 @@
    "id": "1b5bb4a344",
    "name": "澎湖縣流浪動物收容中心",
    "county": "澎湖縣",
-   "rows": 306,
+   "rows": 303,
    "scores": {
-    "photo": 0.9706,
-    "place": 0.0163,
-    "sterilization": 0.9902,
-    "opendate": 0.9869
+    "photo": 0.9802,
+    "place": 0.0165,
+    "sterilization": 0.9901,
+    "opendate": 0.9868
    },
    "grades": {
     "photo": "good",
@@ -646,12 +646,30 @@
    "id": "ad3f398c00",
    "name": "彰化縣流浪狗中途之家臨時收容所",
    "county": "彰化縣",
-   "rows": 284,
+   "rows": 290,
    "scores": {
     "photo": 1.0,
-    "place": 0.0176,
-    "sterilization": 0.6232,
-    "opendate": 0.9754
+    "place": 0.0172,
+    "sterilization": 0.6138,
+    "opendate": 0.9793
+   },
+   "grades": {
+    "photo": "good",
+    "place": "poor",
+    "sterilization": "poor",
+    "opendate": "good"
+   }
+  },
+  {
+   "id": "ec9eec2921",
+   "name": "宜蘭縣流浪動物中途之家",
+   "county": "宜蘭縣",
+   "rows": 252,
+   "scores": {
+    "photo": 0.9722,
+    "place": 0.0159,
+    "sterilization": 0.2698,
+    "opendate": 0.9921
    },
    "grades": {
     "photo": "good",
@@ -675,24 +693,6 @@
     "photo": "poor",
     "place": "good",
     "sterilization": "good",
-    "opendate": "good"
-   }
-  },
-  {
-   "id": "ec9eec2921",
-   "name": "宜蘭縣流浪動物中途之家",
-   "county": "宜蘭縣",
-   "rows": 250,
-   "scores": {
-    "photo": 0.972,
-    "place": 0.016,
-    "sterilization": 0.272,
-    "opendate": 0.992
-   },
-   "grades": {
-    "photo": "good",
-    "place": "poor",
-    "sterilization": "poor",
     "opendate": "good"
    }
   },
@@ -736,12 +736,12 @@
    "id": "e29d9cccaa",
    "name": "高雄市壽山動物保護教育園區",
    "county": "高雄市",
-   "rows": 186,
+   "rows": 188,
    "scores": {
-    "photo": 0.9946,
+    "photo": 0.9947,
     "place": 0.0,
-    "sterilization": 0.4839,
-    "opendate": 0.7742
+    "sterilization": 0.4787,
+    "opendate": 0.7872
    },
    "grades": {
     "photo": "good",
@@ -754,10 +754,10 @@
    "id": "2800f5b8cb",
    "name": "臺南市動物之家灣裡站",
    "county": "臺南市",
-   "rows": 168,
+   "rows": 166,
    "scores": {
     "photo": 1.0,
-    "place": 0.0119,
+    "place": 0.012,
     "sterilization": 0.494,
     "opendate": 1.0
    },
@@ -772,12 +772,12 @@
    "id": "87e430aeaa",
    "name": "苗栗縣動物保護教育園區",
    "county": "苗栗縣",
-   "rows": 159,
+   "rows": 161,
    "scores": {
     "photo": 1.0,
-    "place": 0.8868,
-    "sterilization": 0.956,
-    "opendate": 0.9811
+    "place": 0.8882,
+    "sterilization": 0.9565,
+    "opendate": 0.9689
    },
    "grades": {
     "photo": "good",
@@ -794,7 +794,7 @@
    "scores": {
     "photo": 0.9935,
     "place": 0.0516,
-    "sterilization": 0.7935,
+    "sterilization": 0.8,
     "opendate": 0.9806
    },
    "grades": {
@@ -808,12 +808,12 @@
    "id": "a97f993ff3",
    "name": "新竹市動物保護教育園區",
    "county": "新竹市",
-   "rows": 143,
+   "rows": 142,
    "scores": {
     "photo": 1.0,
     "place": 0.0,
-    "sterilization": 0.965,
-    "opendate": 0.8601
+    "sterilization": 0.9507,
+    "opendate": 0.8592
    },
    "grades": {
     "photo": "good",
@@ -829,9 +829,9 @@
    "rows": 139,
    "scores": {
     "photo": 1.0,
-    "place": 0.0288,
+    "place": 0.036,
     "sterilization": 0.9928,
-    "opendate": 0.8921
+    "opendate": 0.8777
    },
    "grades": {
     "photo": "good",
@@ -880,12 +880,12 @@
    "id": "c5e859af84",
    "name": "新竹縣動物保護教育園區",
    "county": "新竹縣",
-   "rows": 111,
+   "rows": 113,
    "scores": {
-    "photo": 0.973,
-    "place": 0.0811,
+    "photo": 0.9735,
+    "place": 0.0796,
     "sterilization": 1.0,
-    "opendate": 0.991
+    "opendate": 0.9912
    },
    "grades": {
     "photo": "good",
@@ -916,12 +916,12 @@
    "id": "a25e924406",
    "name": "臺東縣動物收容中心",
    "county": "臺東縣",
-   "rows": 81,
+   "rows": 77,
    "scores": {
-    "photo": 0.9877,
-    "place": 0.0741,
-    "sterilization": 0.284,
-    "opendate": 0.9877
+    "photo": 0.987,
+    "place": 0.0779,
+    "sterilization": 0.2987,
+    "opendate": 0.987
    },
    "grades": {
     "photo": "na",
@@ -952,10 +952,10 @@
    "id": "91337660a0",
    "name": "臺中市動物之家后里園區",
    "county": "臺中市",
-   "rows": 50,
+   "rows": 48,
    "scores": {
-    "photo": 0.98,
-    "place": 0.02,
+    "photo": 0.9792,
+    "place": 0.0208,
     "sterilization": 1.0,
     "opendate": 1.0
    },
@@ -1115,11 +1115,11 @@
   "variety": [
    {
     "value": "混種犬",
-    "count": 5511
+    "count": 5526
    },
    {
     "value": "混種貓",
-    "count": 2764
+    "count": 2774
    },
    {
     "value": "混種狗",
@@ -1138,35 +1138,35 @@
    {
     "pkid": "5",
     "name": "宜蘭縣",
-    "rows": 250,
-    "T": 0.124,
-    "F": 0.148,
-    "N": 0.728,
+    "rows": 252,
+    "T": 0.123,
+    "F": 0.1468,
+    "N": 0.7302,
     "T_n": 31,
     "F_n": 37,
-    "N_n": 182
+    "N_n": 184
    },
    {
     "pkid": "20",
     "name": "臺東縣",
-    "rows": 81,
-    "T": 0.1111,
-    "F": 0.1728,
-    "N": 0.716,
+    "rows": 77,
+    "T": 0.1169,
+    "F": 0.1818,
+    "N": 0.7013,
     "T_n": 9,
     "F_n": 14,
-    "N_n": 58
+    "N_n": 54
    },
    {
     "pkid": "16",
     "name": "臺南市",
-    "rows": 624,
-    "T": 0.1955,
-    "F": 0.1955,
-    "N": 0.609,
+    "rows": 628,
+    "T": 0.1943,
+    "F": 0.1943,
+    "N": 0.6115,
     "T_n": 122,
     "F_n": 122,
-    "N_n": 380
+    "N_n": 384
    },
    {
     "pkid": "14",
@@ -1182,13 +1182,13 @@
    {
     "pkid": "11",
     "name": "彰化縣",
-    "rows": 415,
-    "T": 0.706,
-    "F": 0.0313,
-    "N": 0.2627,
+    "rows": 421,
+    "T": 0.696,
+    "F": 0.0333,
+    "N": 0.2708,
     "T_n": 293,
-    "F_n": 13,
-    "N_n": 109
+    "F_n": 14,
+    "N_n": 114
    },
    {
     "pkid": "23",
@@ -1204,46 +1204,57 @@
    {
     "pkid": "17",
     "name": "高雄市",
-    "rows": 506,
-    "T": 0.5968,
-    "F": 0.1838,
-    "N": 0.2194,
-    "T_n": 302,
-    "F_n": 93,
-    "N_n": 111
+    "rows": 508,
+    "T": 0.5965,
+    "F": 0.1811,
+    "N": 0.2224,
+    "T_n": 303,
+    "F_n": 92,
+    "N_n": 113
    },
    {
     "pkid": "4",
     "name": "基隆市",
     "rows": 155,
     "T": 0.6258,
-    "F": 0.1677,
-    "N": 0.2065,
+    "F": 0.1742,
+    "N": 0.2,
     "T_n": 97,
-    "F_n": 26,
-    "N_n": 32
+    "F_n": 27,
+    "N_n": 31
    },
    {
     "pkid": "6",
     "name": "桃園市",
     "rows": 483,
-    "T": 0.1656,
+    "T": 0.1739,
     "F": 0.7019,
-    "N": 0.1325,
-    "T_n": 80,
+    "N": 0.1242,
+    "T_n": 84,
     "F_n": 339,
-    "N_n": 64
+    "N_n": 60
    },
    {
     "pkid": "10",
     "name": "臺中市",
-    "rows": 71,
-    "T": 0.8028,
-    "F": 0.1127,
-    "N": 0.0845,
-    "T_n": 57,
+    "rows": 69,
+    "T": 0.7971,
+    "F": 0.1159,
+    "N": 0.087,
+    "T_n": 55,
     "F_n": 8,
     "N_n": 6
+   },
+   {
+    "pkid": "8",
+    "name": "新竹市",
+    "rows": 142,
+    "T": 0.7535,
+    "F": 0.1972,
+    "N": 0.0493,
+    "T_n": 107,
+    "F_n": 28,
+    "N_n": 7
    },
    {
     "pkid": "18",
@@ -1259,35 +1270,24 @@
    {
     "pkid": "9",
     "name": "苗栗縣",
-    "rows": 173,
-    "T": 0.8613,
-    "F": 0.0983,
-    "N": 0.0405,
-    "T_n": 149,
-    "F_n": 17,
+    "rows": 175,
+    "T": 0.8571,
+    "F": 0.1029,
+    "N": 0.04,
+    "T_n": 150,
+    "F_n": 18,
     "N_n": 7
-   },
-   {
-    "pkid": "8",
-    "name": "新竹市",
-    "rows": 143,
-    "T": 0.7622,
-    "F": 0.2028,
-    "N": 0.035,
-    "T_n": 109,
-    "F_n": 29,
-    "N_n": 5
    },
    {
     "pkid": "2",
     "name": "臺北市",
-    "rows": 947,
-    "T": 0.8849,
-    "F": 0.0813,
-    "N": 0.0338,
+    "rows": 949,
+    "T": 0.883,
+    "F": 0.0822,
+    "N": 0.0348,
     "T_n": 838,
-    "F_n": 77,
-    "N_n": 32
+    "F_n": 78,
+    "N_n": 33
    },
    {
     "pkid": "22",
@@ -1303,67 +1303,67 @@
    {
     "pkid": "3",
     "name": "新北市",
-    "rows": 3165,
-    "T": 0.4183,
-    "F": 0.5627,
-    "N": 0.019,
-    "T_n": 1324,
-    "F_n": 1781,
-    "N_n": 60
+    "rows": 3171,
+    "T": 0.4178,
+    "F": 0.5629,
+    "N": 0.0192,
+    "T_n": 1325,
+    "F_n": 1785,
+    "N_n": 61
    },
    {
     "pkid": "13",
     "name": "雲林縣",
-    "rows": 384,
-    "T": 0.9583,
-    "F": 0.0312,
-    "N": 0.0104,
-    "T_n": 368,
-    "F_n": 12,
-    "N_n": 4
+    "rows": 398,
+    "T": 0.9523,
+    "F": 0.0352,
+    "N": 0.0126,
+    "T_n": 379,
+    "F_n": 14,
+    "N_n": 5
    },
    {
     "pkid": "21",
     "name": "澎湖縣",
-    "rows": 306,
-    "T": 0.8627,
-    "F": 0.1275,
-    "N": 0.0098,
+    "rows": 303,
+    "T": 0.8713,
+    "F": 0.1188,
+    "N": 0.0099,
     "T_n": 264,
-    "F_n": 39,
+    "F_n": 36,
     "N_n": 3
    },
    {
     "pkid": "19",
     "name": "花蓮縣",
     "rows": 139,
-    "T": 0.964,
-    "F": 0.0288,
+    "T": 0.9568,
+    "F": 0.036,
     "N": 0.0072,
-    "T_n": 134,
-    "F_n": 4,
+    "T_n": 133,
+    "F_n": 5,
     "N_n": 1
    },
    {
     "pkid": "12",
     "name": "南投縣",
-    "rows": 320,
-    "T": 0.9594,
-    "F": 0.0375,
+    "rows": 322,
+    "T": 0.9596,
+    "F": 0.0373,
     "N": 0.0031,
-    "T_n": 307,
+    "T_n": 309,
     "F_n": 12,
     "N_n": 1
    },
    {
     "pkid": "7",
     "name": "新竹縣",
-    "rows": 119,
-    "T": 0.6807,
-    "F": 0.3193,
+    "rows": 121,
+    "T": 0.7355,
+    "F": 0.2645,
     "N": 0.0,
-    "T_n": 81,
-    "F_n": 38,
+    "T_n": 89,
+    "F_n": 32,
     "N_n": 0
    },
    {

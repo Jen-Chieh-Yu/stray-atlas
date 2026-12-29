@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T02:09:46Z",
-  "rows": 8794,
+  "snapshot_date": "2026-12-29",
+  "generated_at_utc": "2026-12-29T04:13:35Z",
+  "rows": 8826,
   "district_reference": "loaded",
   "place_kinds": {
-    "blank": 1111,
-    "address": 5311,
-    "district": 1335,
-    "landmark": 926,
+    "blank": 1119,
+    "address": 5326,
+    "district": 1346,
+    "landmark": 924,
     "non_place": 111
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2171,
-      "share": 0.2469
+      "rows": 2183,
+      "share": 0.2473
     },
     "low": {
-      "rows": 5393,
-      "share": 0.6133
+      "rows": 5405,
+      "share": 0.6124
     },
     "none": {
-      "rows": 1222,
-      "share": 0.139
+      "rows": 1230,
+      "share": 0.1394
     }
   },
   "county_source": {
-    "text": 177,
-    "shelter": 7395,
-    "none": 1222
+    "text": 178,
+    "shelter": 7418,
+    "none": 1230
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3511,
-    "verified_against_reference": 3508,
+    "extracted": 3534,
+    "verified_against_reference": 3531,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "新莊區自強街70巷",
-      "新莊區碧江街",
-      "新莊區瓊林南路",
-      "三重區集美街",
-      "鶯歌區鶯桃路242巷"
+      "二崙鄉湳仔路",
+      "二崙鄉民權路",
+      "斗南鎮延平路",
+      "麥寮鄉仁德路",
+      "崙背鄉東興路"
     ],
     "low": [
-      "建東路",
-      "湖元里民權東路六段(原拾獲地:新湖三路)",
-      "康樂里中山北路二段",
-      "河堤路",
-      "公正路"
+      "碧園路一段85巷2號",
+      "自祥街",
+      "大同北路12號",
+      "實踐路253巷55號",
+      "泰安鄉士林村"
     ],
     "none": [
       "民眾不擬續養",
