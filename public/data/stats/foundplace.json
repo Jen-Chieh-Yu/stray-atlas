@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T04:13:35Z",
-  "rows": 8826,
+  "snapshot_date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T02:42:12Z",
+  "rows": 8858,
   "district_reference": "loaded",
   "place_kinds": {
-    "blank": 1119,
-    "address": 5326,
+    "address": 5344,
     "district": 1346,
-    "landmark": 924,
+    "blank": 1132,
+    "landmark": 925,
     "non_place": 111
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2183,
-      "share": 0.2473
+      "rows": 2186,
+      "share": 0.2468
     },
     "low": {
-      "rows": 5405,
-      "share": 0.6124
+      "rows": 5421,
+      "share": 0.612
     },
     "none": {
-      "rows": 1230,
-      "share": 0.1394
+      "rows": 1243,
+      "share": 0.1403
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7418,
-    "none": 1230
+    "shelter": 7437,
+    "none": 1243
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3534,
-    "verified_against_reference": 3531,
+    "extracted": 3537,
+    "verified_against_reference": 3534,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "二崙鄉湳仔路",
-      "二崙鄉民權路",
-      "斗南鎮延平路",
-      "麥寮鄉仁德路",
-      "崙背鄉東興路"
+      "樹林區保安街",
+      "三峽區三層坪67巷29號",
+      "三峽區麻園路37-6號",
+      "新莊區新北大道七段",
+      "鶯歌區建國路420號"
     ],
     "low": [
-      "碧園路一段85巷2號",
-      "自祥街",
-      "大同北路12號",
-      "實踐路253巷55號",
-      "泰安鄉士林村"
+      "安平港聯外道路停車場",
+      "萬大路",
+      "河濱路",
+      "五福四路",
+      "萬里區南勢"
     ],
     "none": [
       "民眾不擬續養",

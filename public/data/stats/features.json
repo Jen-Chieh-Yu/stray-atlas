@@ -1,6 +1,6 @@
 {
- "snapshot_date": "2026-12-29",
- "generated_at_utc": "2026-12-29T04:13:39Z",
+ "snapshot_date": "2026-12-30",
+ "generated_at_utc": "2026-12-30T02:42:17Z",
  "axis": {
   "min_days": 20,
   "max_days": 3000,
@@ -25,11 +25,11 @@
  },
  "small_sample_below": 100,
  "overall": {
-  "n": 8826,
-  "p25_days": 137,
+  "n": 8858,
+  "p25_days": 135,
   "median_days": 377,
-  "p75_days": 1247,
-  "iqr_ratio": 9.1,
+  "p75_days": 1240,
+  "iqr_ratio": 9.19,
   "small_sample": false
  },
  "groups": [
@@ -40,28 +40,28 @@
     {
      "label": "其他",
      "n": 16,
-     "p25_days": 15,
-     "median_days": 69,
-     "p75_days": 104,
-     "iqr_ratio": 6.93,
+     "p25_days": 16,
+     "median_days": 70,
+     "p75_days": 105,
+     "iqr_ratio": 6.56,
      "small_sample": true
     },
     {
      "label": "貓",
-     "n": 2809,
-     "p25_days": 93,
-     "median_days": 248,
+     "n": 2818,
+     "p25_days": 92,
+     "median_days": 247,
      "p75_days": 411,
-     "iqr_ratio": 4.42,
+     "iqr_ratio": 4.47,
      "small_sample": false
     },
     {
      "label": "狗",
-     "n": 6001,
+     "n": 6024,
      "p25_days": 175,
-     "median_days": 580,
-     "p75_days": 1756,
-     "iqr_ratio": 10.03,
+     "median_days": 574,
+     "p75_days": 1748,
+     "iqr_ratio": 9.99,
      "small_sample": false
     }
    ]
@@ -72,20 +72,20 @@
    "items": [
     {
      "label": "品種犬",
-     "n": 394,
-     "p25_days": 102,
-     "median_days": 271,
-     "p75_days": 546,
-     "iqr_ratio": 5.35,
+     "n": 396,
+     "p25_days": 103,
+     "median_days": 272,
+     "p75_days": 543,
+     "iqr_ratio": 5.27,
      "small_sample": false
     },
     {
      "label": "混種犬",
-     "n": 5591,
-     "p25_days": 181,
-     "median_days": 649,
-     "p75_days": 1867,
-     "iqr_ratio": 10.31,
+     "n": 5612,
+     "p25_days": 180,
+     "median_days": 644,
+     "p75_days": 1862,
+     "iqr_ratio": 10.34,
      "small_sample": false
     }
    ]
@@ -97,19 +97,19 @@
     {
      "label": "品種貓",
      "n": 35,
-     "p25_days": 82,
-     "median_days": 223,
-     "p75_days": 370,
-     "iqr_ratio": 4.51,
+     "p25_days": 83,
+     "median_days": 224,
+     "p75_days": 371,
+     "iqr_ratio": 4.47,
      "small_sample": true
     },
     {
      "label": "混種貓",
-     "n": 2774,
-     "p25_days": 95,
+     "n": 2783,
+     "p25_days": 92,
      "median_days": 248,
      "p75_days": 411,
-     "iqr_ratio": 4.33,
+     "iqr_ratio": 4.47,
      "small_sample": false
     }
    ]
@@ -120,29 +120,29 @@
    "items": [
     {
      "label": "小型",
-     "n": 2140,
-     "p25_days": 68,
-     "median_days": 223,
-     "p75_days": 503,
-     "iqr_ratio": 7.4,
+     "n": 2148,
+     "p25_days": 69,
+     "median_days": 224,
+     "p75_days": 496,
+     "iqr_ratio": 7.19,
      "small_sample": false
     },
     {
      "label": "大型",
-     "n": 1598,
-     "p25_days": 150,
-     "median_days": 403,
-     "p75_days": 1097,
-     "iqr_ratio": 7.31,
+     "n": 1611,
+     "p25_days": 140,
+     "median_days": 392,
+     "p75_days": 1080,
+     "iqr_ratio": 7.71,
      "small_sample": false
     },
     {
      "label": "中型",
-     "n": 5088,
-     "p25_days": 187,
-     "median_days": 470,
-     "p75_days": 1524,
-     "iqr_ratio": 8.15,
+     "n": 5099,
+     "p25_days": 185,
+     "median_days": 466,
+     "p75_days": 1525,
+     "iqr_ratio": 8.24,
      "small_sample": false
     }
    ]
@@ -153,20 +153,20 @@
    "items": [
     {
      "label": "幼體",
-     "n": 2439,
-     "p25_days": 88,
-     "median_days": 245,
-     "p75_days": 447,
-     "iqr_ratio": 5.08,
+     "n": 2451,
+     "p25_days": 85,
+     "median_days": 244,
+     "p75_days": 448,
+     "iqr_ratio": 5.27,
      "small_sample": false
     },
     {
      "label": "成體",
-     "n": 6143,
-     "p25_days": 162,
-     "median_days": 452,
-     "p75_days": 1411,
-     "iqr_ratio": 8.71,
+     "n": 6163,
+     "p25_days": 160,
+     "median_days": 448,
+     "p75_days": 1408,
+     "iqr_ratio": 8.8,
      "small_sample": false
     }
    ]
@@ -177,20 +177,20 @@
    "items": [
     {
      "label": "母",
-     "n": 4276,
-     "p25_days": 131,
-     "median_days": 364,
-     "p75_days": 1209,
-     "iqr_ratio": 9.23,
+     "n": 4278,
+     "p25_days": 132,
+     "median_days": 362,
+     "p75_days": 1210,
+     "iqr_ratio": 9.17,
      "small_sample": false
     },
     {
      "label": "公",
-     "n": 4462,
+     "n": 4476,
      "p25_days": 146,
-     "median_days": 399,
-     "p75_days": 1295,
-     "iqr_ratio": 8.87,
+     "median_days": 398,
+     "p75_days": 1290,
+     "iqr_ratio": 8.84,
      "small_sample": false
     }
    ]
@@ -201,29 +201,29 @@
    "items": [
     {
      "label": "未知／不適用",
-     "n": 1097,
-     "p25_days": 37,
-     "median_days": 104,
-     "p75_days": 252,
-     "iqr_ratio": 6.81,
+     "n": 1127,
+     "p25_days": 34,
+     "median_days": 103,
+     "p75_days": 246,
+     "iqr_ratio": 7.24,
      "small_sample": false
     },
     {
      "label": "未絕育",
-     "n": 2939,
+     "n": 2946,
      "p25_days": 153,
      "median_days": 373,
-     "p75_days": 1257,
+     "p75_days": 1258,
      "iqr_ratio": 8.22,
      "small_sample": false
     },
     {
      "label": "已絕育",
-     "n": 4790,
-     "p25_days": 202,
-     "median_days": 510,
-     "p75_days": 1510,
-     "iqr_ratio": 7.48,
+     "n": 4785,
+     "p25_days": 203,
+     "median_days": 511,
+     "p75_days": 1511,
+     "iqr_ratio": 7.44,
      "small_sample": false
     }
    ]
@@ -235,82 +235,82 @@
     {
      "label": "白色",
      "n": 246,
-     "p25_days": 124,
-     "median_days": 309,
-     "p75_days": 1162,
-     "iqr_ratio": 9.37,
+     "p25_days": 125,
+     "median_days": 310,
+     "p75_days": 1163,
+     "iqr_ratio": 9.3,
      "small_sample": false
     },
     {
      "label": "黃色",
-     "n": 1027,
+     "n": 1031,
      "p25_days": 141,
-     "median_days": 468,
-     "p75_days": 1398,
-     "iqr_ratio": 9.91,
+     "median_days": 463,
+     "p75_days": 1392,
+     "iqr_ratio": 9.87,
      "small_sample": false
     },
     {
      "label": "棕色",
      "n": 168,
-     "p25_days": 173,
-     "median_days": 468,
-     "p75_days": 1219,
-     "iqr_ratio": 7.05,
+     "p25_days": 174,
+     "median_days": 469,
+     "p75_days": 1220,
+     "iqr_ratio": 7.01,
      "small_sample": false
     },
     {
      "label": "黑棕色",
      "n": 107,
-     "p25_days": 138,
-     "median_days": 482,
-     "p75_days": 1609,
-     "iqr_ratio": 11.66,
+     "p25_days": 139,
+     "median_days": 483,
+     "p75_days": 1610,
+     "iqr_ratio": 11.58,
      "small_sample": false
     },
     {
      "label": "黃白色",
      "n": 145,
-     "p25_days": 124,
-     "median_days": 510,
-     "p75_days": 1259,
-     "iqr_ratio": 10.15,
+     "p25_days": 125,
+     "median_days": 511,
+     "p75_days": 1260,
+     "iqr_ratio": 10.08,
      "small_sample": false
     },
     {
      "label": "黑白色",
-     "n": 248,
+     "n": 250,
      "p25_days": 200,
-     "median_days": 659,
-     "p75_days": 1659,
-     "iqr_ratio": 8.29,
+     "median_days": 645,
+     "p75_days": 1660,
+     "iqr_ratio": 8.3,
      "small_sample": false
     },
     {
      "label": "黑色",
-     "n": 2817,
-     "p25_days": 197,
-     "median_days": 668,
-     "p75_days": 2115,
-     "iqr_ratio": 10.74,
+     "n": 2828,
+     "p25_days": 190,
+     "median_days": 660,
+     "p75_days": 2108,
+     "iqr_ratio": 11.09,
      "small_sample": false
     },
     {
      "label": "黑黃色",
-     "n": 322,
-     "p25_days": 197,
-     "median_days": 795,
-     "p75_days": 2006,
-     "iqr_ratio": 10.18,
+     "n": 327,
+     "p25_days": 175,
+     "median_days": 756,
+     "p75_days": 1995,
+     "iqr_ratio": 11.4,
      "small_sample": false
     },
     {
      "label": "虎斑色",
      "n": 462,
-     "p25_days": 211,
-     "median_days": 916,
-     "p75_days": 2066,
-     "iqr_ratio": 9.79,
+     "p25_days": 212,
+     "median_days": 917,
+     "p75_days": 2067,
+     "iqr_ratio": 9.75,
      "small_sample": false
     }
    ]
@@ -320,22 +320,22 @@
   "rule": "animal_colour 含「黑」",
   "min_group": 20,
   "shelters_compared": 26,
-  "shelters_dark_longer": 19,
+  "shelters_dark_longer": 18,
   "national": {
    "dark": {
-    "n": 3585,
-    "p25_days": 197,
-    "median_days": 673,
-    "p75_days": 2063,
-    "iqr_ratio": 10.47,
+    "n": 3604,
+    "p25_days": 188,
+    "median_days": 666,
+    "p75_days": 2059,
+    "iqr_ratio": 10.95,
     "small_sample": false
    },
    "light": {
-    "n": 2364,
-    "p25_days": 153,
+    "n": 2368,
+    "p25_days": 154,
     "median_days": 510,
     "p75_days": 1447,
-    "iqr_ratio": 9.46,
+    "iqr_ratio": 9.4,
     "small_sample": false
    }
   },
@@ -346,29 +346,29 @@
     "county": "新北市",
     "dark_n": 72,
     "light_n": 49,
-    "dark_median_days": 1923,
-    "light_median_days": 309,
+    "dark_median_days": 1924,
+    "light_median_days": 310,
     "difference_days": 1614
    },
    {
     "id": "3578faa084",
     "name": "南投縣公立動物收容所",
     "county": "南投縣",
-    "dark_n": 150,
+    "dark_n": 152,
     "light_n": 119,
-    "dark_median_days": 2239,
-    "light_median_days": 844,
+    "dark_median_days": 2240,
+    "light_median_days": 845,
     "difference_days": 1395
    },
    {
     "id": "e1942dfc8c",
     "name": "桃園市動物保護教育園區",
     "county": "桃園市",
-    "dark_n": 265,
-    "light_n": 130,
-    "dark_median_days": 2440,
-    "light_median_days": 1572,
-    "difference_days": 868
+    "dark_n": 264,
+    "light_n": 129,
+    "dark_median_days": 2441,
+    "light_median_days": 1748,
+    "difference_days": 693
    },
    {
     "id": "ff5aaa6763",
@@ -376,8 +376,8 @@
     "county": "新北市",
     "dark_n": 129,
     "light_n": 68,
-    "dark_median_days": 2512,
-    "light_median_days": 1947,
+    "dark_median_days": 2513,
+    "light_median_days": 1948,
     "difference_days": 565
    },
    {
@@ -386,29 +386,19 @@
     "county": "屏東縣",
     "dark_n": 40,
     "light_n": 29,
-    "dark_median_days": 1967,
-    "light_median_days": 1471,
+    "dark_median_days": 1968,
+    "light_median_days": 1472,
     "difference_days": 496
-   },
-   {
-    "id": "c5e859af84",
-    "name": "新竹縣動物保護教育園區",
-    "county": "新竹縣",
-    "dark_n": 53,
-    "light_n": 40,
-    "dark_median_days": 1302,
-    "light_median_days": 1085,
-    "difference_days": 217
    },
    {
     "id": "dc67aab234",
     "name": "新北市板橋區公立動物之家",
     "county": "新北市",
-    "dark_n": 96,
+    "dark_n": 99,
     "light_n": 46,
-    "dark_median_days": 1763,
-    "light_median_days": 1568,
-    "difference_days": 195
+    "dark_median_days": 1757,
+    "light_median_days": 1569,
+    "difference_days": 188
    },
    {
     "id": "200d66f85d",
@@ -416,18 +406,18 @@
     "county": "基隆市",
     "dark_n": 68,
     "light_n": 38,
-    "dark_median_days": 370,
-    "light_median_days": 189,
+    "dark_median_days": 371,
+    "light_median_days": 190,
     "difference_days": 181
    },
    {
     "id": "a97f993ff3",
     "name": "新竹市動物保護教育園區",
     "county": "新竹市",
-    "dark_n": 78,
+    "dark_n": 79,
     "light_n": 42,
-    "dark_median_days": 1840,
-    "light_median_days": 1699,
+    "dark_median_days": 1841,
+    "light_median_days": 1700,
     "difference_days": 141
    },
    {
@@ -436,8 +426,8 @@
     "county": "新北市",
     "dark_n": 44,
     "light_n": 22,
-    "dark_median_days": 1351,
-    "light_median_days": 1215,
+    "dark_median_days": 1352,
+    "light_median_days": 1216,
     "difference_days": 136
    },
    {
@@ -446,9 +436,19 @@
     "county": "雲林縣",
     "dark_n": 273,
     "light_n": 108,
-    "dark_median_days": 1057,
-    "light_median_days": 922,
+    "dark_median_days": 1058,
+    "light_median_days": 923,
     "difference_days": 135
+   },
+   {
+    "id": "c5e859af84",
+    "name": "新竹縣動物保護教育園區",
+    "county": "新竹縣",
+    "dark_n": 54,
+    "light_n": 39,
+    "dark_median_days": 1205,
+    "light_median_days": 1086,
+    "difference_days": 119
    },
    {
     "id": "e32bd54eef",
@@ -456,8 +456,8 @@
     "county": "臺北市",
     "dark_n": 455,
     "light_n": 223,
-    "dark_median_days": 1661,
-    "light_median_days": 1543,
+    "dark_median_days": 1662,
+    "light_median_days": 1544,
     "difference_days": 118
    },
    {
@@ -466,8 +466,8 @@
     "county": "新北市",
     "dark_n": 151,
     "light_n": 108,
-    "dark_median_days": 439,
-    "light_median_days": 326,
+    "dark_median_days": 440,
+    "light_median_days": 327,
     "difference_days": 113
    },
    {
@@ -476,8 +476,8 @@
     "county": "新北市",
     "dark_n": 49,
     "light_n": 27,
-    "dark_median_days": 309,
-    "light_median_days": 223,
+    "dark_median_days": 310,
+    "light_median_days": 224,
     "difference_days": 86
    },
    {
@@ -486,8 +486,8 @@
     "county": "彰化縣",
     "dark_n": 88,
     "light_n": 34,
-    "dark_median_days": 559,
-    "light_median_days": 489,
+    "dark_median_days": 560,
+    "light_median_days": 490,
     "difference_days": 70
    },
    {
@@ -496,59 +496,49 @@
     "county": "花蓮縣",
     "dark_n": 53,
     "light_n": 64,
-    "dark_median_days": 356,
-    "light_median_days": 294,
+    "dark_median_days": 357,
+    "light_median_days": 295,
     "difference_days": 62
    },
    {
     "id": "2800f5b8cb",
     "name": "臺南市動物之家灣裡站",
     "county": "臺南市",
-    "dark_n": 59,
-    "light_n": 72,
-    "dark_median_days": 372,
-    "light_median_days": 343,
-    "difference_days": 29
+    "dark_n": 61,
+    "light_n": 73,
+    "dark_median_days": 369,
+    "light_median_days": 338,
+    "difference_days": 31
    },
    {
     "id": "e29d9cccaa",
     "name": "高雄市壽山動物保護教育園區",
     "county": "高雄市",
-    "dark_n": 75,
-    "light_n": 90,
-    "dark_median_days": 132,
-    "light_median_days": 115,
+    "dark_n": 74,
+    "light_n": 91,
+    "dark_median_days": 133,
+    "light_median_days": 116,
     "difference_days": 17
+   },
+   {
+    "id": "ad3f398c00",
+    "name": "彰化縣流浪狗中途之家臨時收容所",
+    "county": "彰化縣",
+    "dark_n": 139,
+    "light_n": 129,
+    "dark_median_days": 48,
+    "light_median_days": 49,
+    "difference_days": -1
    },
    {
     "id": "87e430aeaa",
     "name": "苗栗縣動物保護教育園區",
     "county": "苗栗縣",
     "dark_n": 76,
-    "light_n": 41,
-    "dark_median_days": 238,
-    "light_median_days": 224,
-    "difference_days": 14
-   },
-   {
-    "id": "ad3f398c00",
-    "name": "彰化縣流浪狗中途之家臨時收容所",
-    "county": "彰化縣",
-    "dark_n": 141,
-    "light_n": 130,
-    "dark_median_days": 47,
-    "light_median_days": 48,
-    "difference_days": -1
-   },
-   {
-    "id": "ec9eec2921",
-    "name": "宜蘭縣流浪動物中途之家",
-    "county": "宜蘭縣",
-    "dark_n": 125,
-    "light_n": 81,
-    "dark_median_days": 203,
-    "light_median_days": 218,
-    "difference_days": -15
+    "light_n": 40,
+    "dark_median_days": 239,
+    "light_median_days": 253,
+    "difference_days": -14
    },
    {
     "id": "036ddab65f",
@@ -556,19 +546,29 @@
     "county": "新北市",
     "dark_n": 207,
     "light_n": 181,
-    "dark_median_days": 373,
-    "light_median_days": 390,
+    "dark_median_days": 374,
+    "light_median_days": 391,
     "difference_days": -17
+   },
+   {
+    "id": "ec9eec2921",
+    "name": "宜蘭縣流浪動物中途之家",
+    "county": "宜蘭縣",
+    "dark_n": 130,
+    "light_n": 81,
+    "dark_median_days": 191,
+    "light_median_days": 219,
+    "difference_days": -28
    },
    {
     "id": "f02e1227af",
     "name": "臺南市動物之家善化站",
     "county": "臺南市",
-    "dark_n": 237,
-    "light_n": 176,
-    "dark_median_days": 144,
-    "light_median_days": 176,
-    "difference_days": -32
+    "dark_n": 241,
+    "light_n": 178,
+    "dark_median_days": 145,
+    "light_median_days": 175,
+    "difference_days": -30
    },
    {
     "id": "1b5bb4a344",
@@ -576,8 +576,8 @@
     "county": "澎湖縣",
     "dark_n": 165,
     "light_n": 116,
-    "dark_median_days": 1008,
-    "light_median_days": 1076,
+    "dark_median_days": 1009,
+    "light_median_days": 1077,
     "difference_days": -68
    },
    {
@@ -586,8 +586,8 @@
     "county": "高雄市",
     "dark_n": 173,
     "light_n": 147,
-    "dark_median_days": 236,
-    "light_median_days": 331,
+    "dark_median_days": 237,
+    "light_median_days": 332,
     "difference_days": -95
    },
    {
@@ -596,8 +596,8 @@
     "county": "金門縣",
     "dark_n": 88,
     "light_n": 86,
-    "dark_median_days": 966,
-    "light_median_days": 1230,
+    "dark_median_days": 967,
+    "light_median_days": 1231,
     "difference_days": -264
    }
   ]
