@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T02:42:12Z",
-  "rows": 8858,
+  "snapshot_date": "2026-12-31",
+  "generated_at_utc": "2026-12-31T02:43:21Z",
+  "rows": 8871,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5344,
+    "address": 5330,
+    "blank": 1158,
     "district": 1346,
-    "blank": 1132,
-    "landmark": 925,
+    "landmark": 926,
     "non_place": 111
   },
   "confidence": {
@@ -16,27 +16,27 @@
       "share": 0.0009
     },
     "medium": {
-      "rows": 2186,
-      "share": 0.2468
+      "rows": 2191,
+      "share": 0.247
     },
     "low": {
-      "rows": 5421,
-      "share": 0.612
+      "rows": 5403,
+      "share": 0.6091
     },
     "none": {
-      "rows": 1243,
-      "share": 0.1403
+      "rows": 1269,
+      "share": 0.1431
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7437,
-    "none": 1243
+    "shelter": 7424,
+    "none": 1269
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3537,
-    "verified_against_reference": 3534,
+    "extracted": 3542,
+    "verified_against_reference": 3539,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,22 +48,22 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
-      "樹林區保安街",
-      "三峽區三層坪67巷29號",
-      "三峽區麻園路37-6號",
-      "新莊區新北大道七段",
-      "鶯歌區建國路420號"
+      "蘆洲區蘆洲區民族路422巷6號6樓",
+      "三重區正義北路275號",
+      "鶯歌區鶯桃路242巷",
+      "蘆洲區長安街303號",
+      "新莊區中港路"
     ],
     "low": [
-      "安平港聯外道路停車場",
-      "萬大路",
-      "河濱路",
-      "五福四路",
-      "萬里區南勢"
+      "迴龍里龍鳳街２９巷",
+      "頭屋鄉明德村",
+      "尖石",
+      "香北路",
+      "林口街"
     ],
     "none": [
-      "民眾不擬續養",
       "動物之家",
+      "民眾不擬續養",
       "不擬續養",
       "所內出生",
       "臺北市動物之家"
