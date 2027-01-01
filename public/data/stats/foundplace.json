@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T02:43:21Z",
-  "rows": 8871,
+  "snapshot_date": "2027-01-01",
+  "generated_at_utc": "2027-01-01T02:45:12Z",
+  "rows": 8884,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5330,
-    "blank": 1158,
-    "district": 1346,
-    "landmark": 926,
+    "address": 5338,
+    "blank": 1157,
+    "district": 1350,
+    "landmark": 928,
     "non_place": 111
   },
   "confidence": {
@@ -17,26 +17,26 @@
     },
     "medium": {
       "rows": 2191,
-      "share": 0.247
+      "share": 0.2466
     },
     "low": {
-      "rows": 5403,
-      "share": 0.6091
+      "rows": 5417,
+      "share": 0.6097
     },
     "none": {
-      "rows": 1269,
-      "share": 0.1431
+      "rows": 1268,
+      "share": 0.1427
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7424,
-    "none": 1269
+    "shelter": 7438,
+    "none": 1268
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
-    "extracted": 3542,
-    "verified_against_reference": 3539,
+    "extracted": 3546,
+    "verified_against_reference": 3543,
     "not_in_that_county": 3
   },
   "samples": {
@@ -48,18 +48,18 @@
       "桃園市平鎮區龍南路244號"
     ],
     "medium": [
+      "崙背鄉東興路",
+      "板橋區中山路一段156號1樓",
       "蘆洲區蘆洲區民族路422巷6號6樓",
       "三重區正義北路275號",
-      "鶯歌區鶯桃路242巷",
-      "蘆洲區長安街303號",
-      "新莊區中港路"
+      "鶯歌區鶯桃路242巷"
     ],
     "low": [
-      "迴龍里龍鳳街２９巷",
-      "頭屋鄉明德村",
-      "尖石",
-      "香北路",
-      "林口街"
+      "坑口里山菓路２１７巷",
+      "大眾三路",
+      "國民二段",
+      "福和一路",
+      "南橋路"
     ],
     "none": [
       "動物之家",

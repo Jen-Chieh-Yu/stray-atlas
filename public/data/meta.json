@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T02:43:20Z",
-  "source_file": "data/raw/2026-12-31.csv.gz",
-  "rows": 8871,
+  "snapshot_date": "2027-01-01",
+  "generated_at_utc": "2027-01-01T02:45:11Z",
+  "source_file": "data/raw/2027-01-01.csv.gz",
+  "rows": 8884,
   "columns_in_source": 28,
   "columns_after_clean": 20,
   "fields": {
@@ -83,7 +83,7 @@
   ],
   "cleaning_actions": {
     "opendate_sentinel_nulled": 98,
-    "opendate_in_the_future": 44,
+    "opendate_in_the_future": 48,
     "rows_without_createtime": 0
   },
   "coverage": {
@@ -95,22 +95,22 @@
     "animal_Variety": 0.9995,
     "animal_sex": 1.0,
     "animal_bodytype": 1.0,
-    "animal_colour": 0.9698,
-    "animal_age": 0.9725,
+    "animal_colour": 0.9697,
+    "animal_age": 0.9726,
     "animal_sterilization": 1.0,
-    "animal_foundplace": 0.8695,
-    "animal_remark": 0.3054,
-    "animal_opendate": 0.958,
-    "animal_update": 0.7597,
+    "animal_foundplace": 0.8698,
+    "animal_remark": 0.3057,
+    "animal_opendate": 0.9575,
+    "animal_update": 0.7596,
     "animal_createtime": 1.0,
     "shelter_name": 1.0,
-    "album_file": 0.7796,
+    "album_file": 0.7799,
     "shelter_address": 1.0,
     "shelter_tel": 1.0
   },
   "variety_groups": {
-    "mixed": 8411,
-    "breed": 444,
+    "mixed": 8425,
+    "breed": 443,
     "unknown": 16
   },
   "areas": 22,
@@ -170,14 +170,14 @@
   ],
   "days_in_shelter": {
     "median": 376,
-    "p75": 1239,
-    "p90": 2642,
-    "max": 4795
+    "p75": 1236,
+    "p90": 2641,
+    "max": 4796
   },
   "foundplace": {
-    "rows": 8871,
-    "nonblank_rows": 7713,
-    "unique_values": 4933,
+    "rows": 8884,
+    "nonblank_rows": 7727,
+    "unique_values": 4937,
     "rows_with_county_name": 182,
     "share_of_all_rows_with_county_name": 0.0205,
     "rows_with_county_or_city_character": 335,
