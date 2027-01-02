@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T02:45:12Z",
-  "rows": 8884,
+  "snapshot_date": "2027-01-02",
+  "generated_at_utc": "2027-01-02T02:42:05Z",
+  "rows": 8887,
   "district_reference": "loaded",
   "place_kinds": {
-    "address": 5338,
-    "blank": 1157,
+    "address": 5341,
+    "blank": 1158,
     "district": 1350,
-    "landmark": 928,
+    "landmark": 927,
     "non_place": 111
   },
   "confidence": {
@@ -17,21 +17,21 @@
     },
     "medium": {
       "rows": 2191,
-      "share": 0.2466
+      "share": 0.2465
     },
     "low": {
-      "rows": 5417,
-      "share": 0.6097
+      "rows": 5419,
+      "share": 0.6098
     },
     "none": {
-      "rows": 1268,
-      "share": 0.1427
+      "rows": 1269,
+      "share": 0.1428
     }
   },
   "county_source": {
     "text": 178,
-    "shelter": 7438,
-    "none": 1268
+    "shelter": 7440,
+    "none": 1269
   },
   "county_from_text_differs_from_shelter": 14,
   "district": {
@@ -55,11 +55,11 @@
       "鶯歌區鶯桃路242巷"
     ],
     "low": [
-      "坑口里山菓路２１７巷",
-      "大眾三路",
-      "國民二段",
-      "福和一路",
-      "南橋路"
+      "濱江街",
+      "泉源里登山路",
+      "木柵路5段",
+      "龍德路",
+      "合和巷30號"
     ],
     "none": [
       "動物之家",
